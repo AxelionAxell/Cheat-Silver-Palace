@@ -1,4 +1,5 @@
 # XYZ SilverPalace-cheat
+report issue if have bug or add feature
 # Features
 
 ## Player
